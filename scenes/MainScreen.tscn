@@ -1,0 +1,74 @@
+[gd_scene load_steps=9 format=3 uid="uid://dmgf1dermutwn"]
+
+[ext_resource type="Script" uid="uid://dsiicjo104q18" path="res://assets/icons/main_screen_ui/MainScreen.gd" id="1_1qtqp"]
+[ext_resource type="Texture2D" uid="uid://cxodt1sn0v1ul" path="res://assets/icons/main_screen_ui/main_screen.png" id="2_aq8o2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ru7p0"]
+atlas = ExtResource("2_aq8o2")
+region = Rect2(0, 0, 256, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oh5ek"]
+atlas = ExtResource("2_aq8o2")
+region = Rect2(256, 0, 256, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8qtet"]
+atlas = ExtResource("2_aq8o2")
+region = Rect2(0, 128, 256, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qk1n2"]
+atlas = ExtResource("2_aq8o2")
+region = Rect2(256, 128, 256, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_re5uo"]
+atlas = ExtResource("2_aq8o2")
+region = Rect2(0, 256, 256, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kwjsf"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ru7p0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oh5ek")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8qtet")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qk1n2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_re5uo")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="MainScreen" type="Node"]
+script = ExtResource("1_1qtqp")
+
+[node name="main_screen" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+position = Vector2(578.00006, 324.00003)
+scale = Vector2(4.4921875, 5.0312505)
+sprite_frames = SubResource("SpriteFrames_kwjsf")
+frame_progress = 0.17145383
+
+[node name="play_button" type="Button" parent="."]
+texture_filter = 1
+offset_left = 582.0
+offset_top = 364.0
+offset_right = 666.0
+offset_bottom = 428.0
+
+[node name="setting_button" type="Button" parent="."]
+offset_left = 886.0
+offset_top = 445.0
+offset_right = 1018.0
+offset_bottom = 514.0
+theme_override_colors/font_color = Color(0.92156863, 0.87058824, 0.7764706, 0)
+theme_override_colors/font_focus_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)

@@ -1,0 +1,29 @@
+[gd_scene load_steps=4 format=3 uid="uid://c46ptahvqx8fg"]
+
+[ext_resource type="Texture2D" uid="uid://blo2fsgdkw38s" path="res://entities/other-entities/usb_key/FLASH DRIVE.png" id="1_175p5"]
+[ext_resource type="Script" uid="uid://bxof8nac81ulr" path="res://entities/other-entities/usb_key/USBKey.gd" id="1_e8w3f"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e8w3f"]
+
+[node name="USBKey" type="CharacterBody2D"]
+script = ExtResource("1_e8w3f")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("1_175p5")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_e8w3f")
+
+[node name="Label" type="Label" parent="."]
+texture_filter = 1
+offset_left = -21.0
+offset_top = -30.0
+offset_right = 22.0
+offset_bottom = -14.0
+theme_override_font_sizes/font_size = 11
+text = "Press 'E'"

@@ -1,0 +1,30 @@
+[gd_scene load_steps=4 format=3 uid="uid://dc4krvldua417"]
+
+[ext_resource type="Texture2D" uid="uid://jua6cspy7xja" path="res://entities/other-entities/computer/PC.png" id="1_f4crj"]
+[ext_resource type="Script" uid="uid://ccvyklu2hba8g" path="res://entities/other-entities/computer/ComputerLVL3.gd" id="1_n667l"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n667l"]
+size = Vector2(104, 80)
+
+[node name="ComputerLVL3" type="Node2D"]
+script = ExtResource("1_n667l")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("1_f4crj")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(4, 0)
+shape = SubResource("RectangleShape2D_n667l")
+
+[node name="Label" type="Label" parent="."]
+texture_filter = 1
+offset_left = -16.0
+offset_top = -64.0
+offset_right = 27.0
+offset_bottom = -48.0
+theme_override_font_sizes/font_size = 11
+text = "Press 'E'"

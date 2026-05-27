@@ -1,0 +1,40 @@
+[gd_scene load_steps=5 format=3 uid="uid://dldrm76okumdm"]
+
+[ext_resource type="Texture2D" uid="uid://b7jk6lmd5dqfw" path="res://entities/terrain/tileset/LVL 2/LVL 2 STAIRS.png" id="1_6cj1r"]
+[ext_resource type="Script" uid="uid://6k4n6bp38gus" path="res://entities/other-entities/platform/Platform.gd" id="1_12s3x"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_12s3x"]
+size = Vector2(84, 17)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d00i2"]
+size = Vector2(84, 25)
+
+[node name="Platform" type="Node2D"]
+script = ExtResource("1_12s3x")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(29, 0)
+scale = Vector2(2.6249998, 1)
+texture = ExtResource("1_6cj1r")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(29, -7.5)
+shape = SubResource("RectangleShape2D_12s3x")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(29, -11.5)
+shape = SubResource("RectangleShape2D_d00i2")
+
+[node name="Label" type="Label" parent="."]
+texture_filter = 1
+offset_left = 6.0
+offset_top = -74.0
+offset_right = 49.0
+offset_bottom = -58.0
+theme_override_font_sizes/font_size = 11
+text = "Press 'E'"

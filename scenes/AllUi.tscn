@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://jr1thj71lfr0"]
+
+[ext_resource type="PackedScene" uid="uid://cnqdwp0hcfbnq" path="res://scenes/Ui.tscn" id="1_g6rqw"]
+[ext_resource type="PackedScene" uid="uid://beb78nylkla2l" path="res://assets/icons/game_over_ui/GameOverScreen.tscn" id="2_57pf6"]
+
+[node name="AllUi" type="CanvasLayer"]
+
+[node name="UI" parent="." instance=ExtResource("1_g6rqw")]
+
+[node name="GameOverScreen" parent="." instance=ExtResource("2_57pf6")]

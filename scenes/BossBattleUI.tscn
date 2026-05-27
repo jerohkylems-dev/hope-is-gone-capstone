@@ -1,0 +1,73 @@
+[gd_scene load_steps=3 format=3 uid="uid://yv6py105xr3b"]
+
+[ext_resource type="Script" uid="uid://b0v7qgjaeirup" path="res://scenes/FallingCode.gd" id="1_3egpx"]
+[ext_resource type="Texture2D" uid="uid://caxd5ltqbrtlc" path="res://assets/icons/mini_ide/DIALOGUE BOX 2.png" id="1_xb058"]
+
+[node name="BossBattleUI" type="CanvasLayer"]
+
+[node name="Background" type="TextureRect" parent="."]
+texture_filter = 1
+offset_left = -13.0
+offset_top = 67.0
+offset_right = 1166.0
+offset_bottom = 760.0
+texture = ExtResource("1_xb058")
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="."]
+texture_filter = 1
+offset_left = 81.0
+offset_top = 330.0
+offset_right = 518.0
+offset_bottom = 361.0
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "Type the falling code to attack the Enemy"
+
+[node name="FallingCodeWrapper" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -193.0
+offset_top = -3.0
+offset_right = 146.0
+offset_bottom = 91.0
+grow_horizontal = 2
+
+[node name="FallingCodeBG" type="ColorRect" parent="FallingCodeWrapper"]
+layout_mode = 0
+offset_right = 40.0
+color = Color(0, 0, 0, 1)
+
+[node name="FallingCode" type="RichTextLabel" parent="FallingCodeWrapper"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -3.0
+offset_right = 291.0
+offset_bottom = 59.0
+script = ExtResource("1_3egpx")
+
+[node name="TypedSummary" type="ScrollContainer" parent="."]
+texture_filter = 1
+offset_left = 696.0
+offset_top = 332.0
+offset_right = 1092.0
+offset_bottom = 589.0
+
+[node name="RichTextLabel" type="RichTextLabel" parent="TypedSummary"]
+layout_mode = 2
+
+[node name="TypingInput" type="LineEdit" parent="."]
+offset_left = 84.0
+offset_top = 371.0
+offset_right = 629.0
+offset_bottom = 505.0
+
+[node name="TurnInfo" type="RichTextLabel" parent="."]
+offset_left = 89.0
+offset_top = 515.0
+offset_right = 631.0
+offset_bottom = 571.0
+
+[node name="HealthBar" type="Sprite2D" parent="."]

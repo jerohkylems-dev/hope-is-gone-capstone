@@ -1,0 +1,29 @@
+[gd_scene load_steps=4 format=3 uid="uid://cyxw2opj0jghl"]
+
+[ext_resource type="Script" uid="uid://kmq6ctsx233r" path="res://entities/other-entities/weapon/Weapon.gd" id="1_tdays"]
+[ext_resource type="Texture2D" uid="uid://p1ali8s12as5" path="res://entities/other-entities/weapon/WEAPON.png" id="2_3ref1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u3ppl"]
+size = Vector2(12, 9)
+
+[node name="Weapon" type="Area2D"]
+script = ExtResource("1_tdays")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(-54.5, -55.5)
+scale = Vector2(0.14843753, 0.1328125)
+texture = ExtResource("2_3ref1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-56, -57.5)
+shape = SubResource("RectangleShape2D_u3ppl")
+
+[node name="Label" type="Label" parent="."]
+texture_filter = 1
+offset_left = -77.0
+offset_top = -77.0
+offset_right = -34.0
+offset_bottom = -61.0
+theme_override_font_sizes/font_size = 11
+text = "Press 'E'"

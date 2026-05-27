@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=3 uid="uid://c4dtm68yjoxos"]
+
+[ext_resource type="Texture2D" uid="uid://b13lkdvo66omm" path="res://entities/background/mainbg.png" id="1_h6bwv"]
+
+[node name="BaseLevel" type="Node"]
+
+[node name="TextureRect" type="TextureRect" parent="."]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -255.0
+offset_top = 75.0
+offset_right = 346.0
+offset_bottom = -96.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_h6bwv")
+stretch_mode = 1

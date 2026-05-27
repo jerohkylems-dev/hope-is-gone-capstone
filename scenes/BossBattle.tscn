@@ -1,0 +1,30 @@
+[gd_scene load_steps=6 format=3 uid="uid://cmjqo3wy2p8s6"]
+
+[ext_resource type="Script" uid="uid://c0rasare4jcwv" path="res://scenes/BossBattle.gd" id="1_w1i8e"]
+[ext_resource type="Texture2D" uid="uid://dry3pwqeeuq3j" path="res://entities/main-character/JR BACK.png" id="2_nniem"]
+[ext_resource type="Texture2D" uid="uid://bgcqp66mwb511" path="res://entities/background/BATTLE BG.png" id="2_vlguq"]
+[ext_resource type="PackedScene" uid="uid://byr6owkk0ggso" path="res://entities/enemies/boss/level2/Boss.tscn" id="3_w1i8e"]
+[ext_resource type="PackedScene" uid="uid://yv6py105xr3b" path="res://scenes/BossBattleUI.tscn" id="5_eed10"]
+
+[node name="BossBattle" type="CanvasLayer"]
+script = ExtResource("1_w1i8e")
+
+[node name="Background" type="TextureRect" parent="."]
+texture_filter = 1
+offset_left = 149.0
+offset_top = 51.0
+offset_right = 985.0
+offset_bottom = 582.0
+texture = ExtResource("2_vlguq")
+
+[node name="MainCharacter" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(319, 171.50002)
+scale = Vector2(4.2499995, 4.171875)
+texture = ExtResource("2_nniem")
+
+[node name="Boss" parent="." instance=ExtResource("3_w1i8e")]
+position = Vector2(793, 166)
+scale = Vector2(3, 3)
+
+[node name="BossBattleUI" parent="." instance=ExtResource("5_eed10")]

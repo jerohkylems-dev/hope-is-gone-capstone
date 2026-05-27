@@ -1,0 +1,48 @@
+[gd_scene load_steps=3 format=3 uid="uid://c1jm6tdhjettc"]
+
+[ext_resource type="Texture2D" uid="uid://caxd5ltqbrtlc" path="res://assets/icons/mini_ide/DIALOGUE BOX 2.png" id="1_hxtna"]
+[ext_resource type="Script" uid="uid://ccwndih7x7ebw" path="res://entities/other-entities/instruction/InstructionDialogue.gd" id="1_lf1gp"]
+
+[node name="InstructionDialogue" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_lf1gp")
+
+[node name="Background" type="TextureRect" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 665.0
+offset_top = -392.0
+offset_right = 1139.0
+offset_bottom = 661.0
+texture = ExtResource("1_hxtna")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 713.0
+offset_top = 75.0
+offset_right = 1096.0
+offset_bottom = 551.0
+
+[node name="Label_Title" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="Label_Text" type="Label" parent="VBoxContainer/ScrollContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="Button_Skip" type="Button" parent="VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "Skip
+"
+
+[node name="Button_Continue" type="Button" parent="VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "Continue"

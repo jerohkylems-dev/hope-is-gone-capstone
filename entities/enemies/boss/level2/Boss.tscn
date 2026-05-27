@@ -1,0 +1,43 @@
+[gd_scene load_steps=8 format=3 uid="uid://byr6owkk0ggso"]
+
+[ext_resource type="Texture2D" uid="uid://cvlyehxey8s0s" path="res://entities/enemies/boss/level2/LVL2 BOSS2.png" id="1_q67un"]
+[ext_resource type="Texture2D" uid="uid://bwaywpushtn4t" path="res://entities/enemies/boss/level2/LVL2 BOSS1.png" id="2_rviaa"]
+[ext_resource type="Script" uid="uid://dkwltuew4bodi" path="res://entities/enemies/boss/level2/Boss.gd" id="3_rviaa"]
+[ext_resource type="Texture2D" uid="uid://cq18ldvohe816" path="res://entities/enemies/boss/level2/HEALTH.png" id="4_v04y4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v04y4"]
+atlas = ExtResource("1_q67un")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0cnod"]
+atlas = ExtResource("2_rviaa")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2hw6j"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v04y4")
+}],
+"loop": true,
+"name": &"attack",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0cnod")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Boss" type="AnimatedSprite2D"]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_2hw6j")
+script = ExtResource("3_rviaa")
+
+[node name="HealthBar" type="Sprite2D" parent="."]
+position = Vector2(1.5, 37)
+scale = Vector2(3.46875, 1)
+texture = ExtResource("4_v04y4")

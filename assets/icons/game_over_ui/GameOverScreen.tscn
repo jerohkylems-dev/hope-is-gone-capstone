@@ -1,0 +1,32 @@
+[gd_scene load_steps=3 format=3 uid="uid://beb78nylkla2l"]
+
+[ext_resource type="Script" uid="uid://dcj7yhrqcgfmv" path="res://GameOver.gd" id="1_21re2"]
+[ext_resource type="Texture2D" uid="uid://tg251t71p3ow" path="res://assets/icons/game_over_ui/GAME OVER SCREEN.png" id="2_4okcl"]
+
+[node name="GameOverScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_21re2")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 241.0
+offset_top = 160.0
+offset_right = 882.0
+offset_bottom = 470.0
+texture = ExtResource("2_4okcl")
+
+[node name="retry_btn" type="Button" parent="."]
+layout_mode = 0
+offset_left = 592.0
+offset_top = 359.0
+offset_right = 827.0
+offset_bottom = 445.0
+
+[node name="home_btn" type="Button" parent="."]
+layout_mode = 0
+offset_left = 326.0
+offset_top = 358.0
+offset_right = 540.0
+offset_bottom = 446.0

@@ -1,0 +1,64 @@
+[gd_scene load_steps=10 format=3 uid="uid://4ao0o62vhar2"]
+
+[ext_resource type="Script" uid="uid://dpq4nyr6xhvhl" path="res://entities/companion_robot/CompanionRobot.gd" id="1_16vjn"]
+[ext_resource type="Texture2D" uid="uid://bervujjd1qy21" path="res://entities/companion_robot/Drone neutral animation.png" id="1_qkohi"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_16vjn"]
+atlas = ExtResource("1_qkohi")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t75fx"]
+atlas = ExtResource("1_qkohi")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c8wjo"]
+atlas = ExtResource("1_qkohi")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_78skx"]
+atlas = ExtResource("1_qkohi")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f6dy2"]
+atlas = ExtResource("1_qkohi")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_asjv1"]
+atlas = ExtResource("1_qkohi")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_e2fjg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_16vjn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t75fx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c8wjo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_78skx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f6dy2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_asjv1")
+}],
+"loop": true,
+"name": &"float",
+"speed": 6.0
+}]
+
+[node name="CompanionRobot" type="CharacterBody2D"]
+script = ExtResource("1_16vjn")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+scale = Vector2(0.75, 0.75)
+sprite_frames = SubResource("SpriteFrames_e2fjg")
+animation = &"float"
+frame_progress = 0.69559324

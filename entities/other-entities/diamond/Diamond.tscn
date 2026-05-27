@@ -1,0 +1,49 @@
+[gd_scene load_steps=7 format=3 uid="uid://c3i6dsg511bmj"]
+
+[ext_resource type="Script" uid="uid://cjyamq1erpobi" path="res://Diamond.gd" id="1_ml5xd"]
+[ext_resource type="Texture2D" uid="uid://bd376tfwokie7" path="res://entities/other-entities/diamond/DIAMOND ANIMATION.png" id="2_d4c25"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6mghy"]
+atlas = ExtResource("2_d4c25")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5ajic"]
+atlas = ExtResource("2_d4c25")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5xqr3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6mghy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5ajic")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kwp40"]
+size = Vector2(32, 30)
+
+[node name="Diamond" type="Area2D"]
+script = ExtResource("1_ml5xd")
+
+[node name="Diamond_animation" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_5xqr3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_kwp40")
+
+[node name="Label" type="Label" parent="."]
+texture_filter = 1
+offset_left = -19.0
+offset_top = -33.0
+offset_right = 21.0
+offset_bottom = -17.0
+theme_override_font_sizes/font_size = 11
+text = "Press 'E'"

@@ -1,0 +1,35 @@
+[gd_scene load_steps=3 format=3 uid="uid://cnqdwp0hcfbnq"]
+
+[ext_resource type="Texture2D" uid="uid://bsg1xkre4hfpq" path="res://assets/icons/in_game_setting_ui/menu_icon.png" id="1_agcvy"]
+[ext_resource type="Script" uid="uid://b1qdaweuxk6a1" path="res://scenes/Ui.gd" id="1_g3ve3"]
+
+[node name="UI" type="CanvasLayer"]
+script = ExtResource("1_g3ve3")
+
+[node name="setting_ui_layer" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="hp_bar" type="TextureRect" parent="setting_ui_layer"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 15.000001
+offset_right = 143.0
+offset_bottom = 64.0
+scale = Vector2(1.5, 1.5)
+stretch_mode = 4
+
+[node name="setting_button" type="Button" parent="setting_ui_layer"]
+texture_filter = 1
+custom_minimum_size = Vector2(1, 1)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = 1075.0
+offset_top = 3.0
+offset_right = 1211.0
+offset_bottom = 139.0
+grow_horizontal = 0
+scale = Vector2(0.5, 0.5)
+icon = ExtResource("1_agcvy")

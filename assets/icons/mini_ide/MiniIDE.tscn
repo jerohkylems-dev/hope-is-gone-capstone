@@ -1,0 +1,70 @@
+[gd_scene load_steps=3 format=3 uid="uid://c055r48dxc64g"]
+
+[ext_resource type="Script" uid="uid://cvdfcrk2arh2y" path="res://MiniIDE.gd" id="1_214qs"]
+[ext_resource type="Texture2D" uid="uid://caxd5ltqbrtlc" path="res://assets/icons/mini_ide/DIALOGUE BOX 2.png" id="2_4n6lf"]
+
+[node name="MiniIDE" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 2.0
+offset_top = 373.0
+offset_right = 42.0
+offset_bottom = 413.0
+script = ExtResource("1_214qs")
+
+[node name="Background" type="TextureRect" parent="."]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 618.0
+offset_top = -696.0
+offset_right = 1071.0
+offset_bottom = 190.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_4n6lf")
+
+[node name="Panel" type="MarginContainer" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 694.0
+offset_top = -291.0
+offset_right = 1033.0
+offset_bottom = 105.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel"]
+layout_mode = 2
+
+[node name="ProblemLabel" type="RichTextLabel" parent="Panel/VBoxContainer"]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Panel/VBoxContainer"]
+texture_filter = 1
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="CodeSnippet" type="RichTextLabel" parent="Panel/VBoxContainer/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+scroll_following = true
+scroll_following_visible_characters = true
+autowrap_mode = 0
+horizontal_alignment = 3
+justification_flags = 161
+
+[node name="InputField" type="LineEdit" parent="Panel/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+
+[node name="SubmitButton" type="Button" parent="Panel/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "Submit"
+
+[node name="FeedbackLabel" type="Label" parent="Panel/VBoxContainer"]
+layout_mode = 2

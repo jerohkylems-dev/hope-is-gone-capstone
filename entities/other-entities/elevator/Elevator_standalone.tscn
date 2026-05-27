@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://bs0x8eeq4opdv"]
+
+[ext_resource type="Texture2D" uid="uid://dfthm7i4h74rx" path="res://entities/other-entities/elevator/Elevator_close.png" id="1_i1dlf"]
+
+[node name="TextureRect" type="TextureRect"]
+offset_right = 97.0
+offset_bottom = 94.0
+texture = ExtResource("1_i1dlf")
